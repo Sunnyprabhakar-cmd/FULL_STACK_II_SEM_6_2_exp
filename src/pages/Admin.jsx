@@ -15,7 +15,7 @@ const Admin = () => {
 
         <tbody>
           <tr>
-            <td>Phulchand</td>
+            <td>Sunny Prabhakar</td>
             <td>Admin</td>
             <td>Active</td>
           </tr>
